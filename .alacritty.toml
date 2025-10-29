@@ -1,0 +1,23 @@
+[general]
+import = [
+  "~/.config/alacritty/themes/themes/solarized_dark.toml"
+]
+
+[window]
+dimensions = { columns = 80, lines = 24 }
+padding = { x = 4, y = 4 }
+resize_increments = true
+
+[font]
+normal = { family = "Anonymous Pro", style = "Regular" }
+size = 15
+offset = { y = 2 }
+
+[bell]
+animation = "Ease"
+duration = 200
+color = "#555555"
+command = { program = "osascript", args = [ "-e", "beep" ] }
+
+[mouse]
+hide_when_typing = false
